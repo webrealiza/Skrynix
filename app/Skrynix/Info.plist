@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Privacy - Accessibility Usage Description</key>
+	<string>Skrynix necesita permisos de accesibilidad para escuchar el atajo de teclado global (⌥ + R) y poder grabar en segundo plano.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Skrynix necesita acceder al micrófono para poder incluir tu voz en las grabaciones de pantalla.</string>
+	<key>Application is an agent (UIElement)⁠</key>
+	<true/>
+</dict>
+</plist>
