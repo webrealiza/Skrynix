@@ -5,7 +5,7 @@ import Combine
 import SwiftUI
 import AppKit
 import CoreMedia
-import ApplicationServices
+import CoreGraphics
 
 /// Atajo de teclado global (por defecto ⌥R).
 struct Shortcut {
@@ -63,6 +63,7 @@ class RecordingManager: NSObject, ObservableObject {
 
     private var overlayWindow: NSPanel? // NSPanel para soporte FullScreen
     private var statusItem: NSStatusItem?
+    private var shortcutTap: CFMachPort?
     private var timeMenuItem: NSMenuItem?
 
     private let minimumFreeBytes: Int64 = 2_000_000_000
@@ -151,13 +152,35 @@ class RecordingManager: NSObject, ObservableObject {
             let handled = MainActor.assumeIsolated { self?.handleLocalKey(event) ?? false }
             return handled ? nil : event
         }
-        // Con otra app en primer plano (necesita permiso de Accesibilidad)
-        NSEvent.addGlobalMonitorForEvents(matching: .keyDown) { [weak self] event in
-            MainActor.assumeIsolated {
-                guard let self, !event.isARepeat, self.shortcut.matches(event) else { return }
-                self.toggleRecording()
+    }
+
+    /// Con otra app en primer plano. Necesita el permiso de Monitorización de entrada.
+    func startGlobalShortcut() {
+        guard shortcutTap == nil, CGPreflightListenEventAccess() else { return }
+        let callback: CGEventTapCallBack = { _, type, event, info in
+            if let info {
+                let manager = Unmanaged<RecordingManager>.fromOpaque(info).takeUnretainedValue()
+                MainActor.assumeIsolated { manager.handleGlobal(type: type, event: event) }
             }
+            return Unmanaged.passUnretained(event)
         }
+        guard let tap = CGEvent.tapCreate(tap: .cgSessionEventTap, place: .headInsertEventTap, options: .listenOnly,
+                                          eventsOfInterest: CGEventMask(1 << CGEventType.keyDown.rawValue),
+                                          callback: callback,
+                                          userInfo: Unmanaged.passUnretained(self).toOpaque()) else { return }
+        CFRunLoopAddSource(CFRunLoopGetMain(), CFMachPortCreateRunLoopSource(nil, tap, 0), .commonModes)
+        shortcutTap = tap
+    }
+
+    private func handleGlobal(type: CGEventType, event: CGEvent) {
+        if type == .tapDisabledByTimeout || type == .tapDisabledByUserInput {
+            if let shortcutTap { CGEvent.tapEnable(tap: shortcutTap, enable: true) }
+            return
+        }
+        // Con Skrynix delante ya responde el monitor local: así no se dispara dos veces
+        guard type == .keyDown, !NSApp.isActive, let key = NSEvent(cgEvent: event),
+              !key.isARepeat, shortcut.matches(key) else { return }
+        toggleRecording()
     }
 
     private func handleLocalKey(_ event: NSEvent) -> Bool {
@@ -189,16 +212,18 @@ class RecordingManager: NSObject, ObservableObject {
         isCapturingShortcut = false
     }
 
-    func requestAccessibilityPermission() {
-        let options = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary
-        _ = AXIsProcessTrustedWithOptions(options)
-    }
-
     // --- INICIO CON TEMPORIZADOR ---
     func toggleRecording() {
         if isRecording {
             Task { await stopRecording() }
         } else if !isBusy {
+            guard Permission.screen.isGranted else {
+                PermissionsModel.shared.refresh()
+                PermissionsModel.shared.isPresented = true
+                openMainWindow?()
+                NSApp.activate(ignoringOtherApps: true)
+                return
+            }
             startWithCountdown()
         }
     }

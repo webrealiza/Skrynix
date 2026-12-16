@@ -4,6 +4,7 @@ import Combine
 
 struct ContentView: View {
     @ObservedObject private var recorder = RecordingManager.shared
+    @ObservedObject private var permissions = PermissionsModel.shared
     @Environment(\.openWindow) private var openWindow
     
     let delays = [0: "Sin espera", 3: "3 Segundos", 5: "5 Segundos", 10: "10 Segundos"]
@@ -23,6 +24,9 @@ struct ContentView: View {
             VisualEffectView(material: .hudWindow, blendingMode: .behindWindow)
                 .ignoresSafeArea()
             
+            if permissions.isPresented {
+                PermissionsView(model: permissions)
+            } else {
             VStack(spacing: 20) {
                 HeaderView(isRecording: recorder.isRecording || recorder.showsCountdown)
                 
@@ -105,10 +109,12 @@ struct ContentView: View {
                 )
             }
             .padding(25)
+            }
         }
         .frame(width: 420, height: 640)
         .onAppear {
             recorder.openMainWindow = { openWindow(id: "main") }
+            permissions.refresh()
         }
     }
     

@@ -22,8 +22,13 @@ struct SkrynixApp: App {
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
     func applicationDidFinishLaunching(_ notification: Notification) {
-        RecordingManager.shared.requestAccessibilityPermission()
+        PermissionsModel.shared.refresh()
         UpdaterManager.shared.verificarActualizaciones()
+    }
+
+    // Al volver de Ajustes se actualizan los permisos
+    func applicationDidBecomeActive(_ notification: Notification) {
+        PermissionsModel.shared.refresh()
     }
 
     // Cerrar la ventana no debe cortar una grabación
