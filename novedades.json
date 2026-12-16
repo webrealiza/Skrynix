@@ -1,9 +1,33 @@
 [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
 {
   "version": "1.0.6",
   "fecha": "28/08/2026",
   "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.6/Skrynix_Instalador_V1.0.6.dmg",
   "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
     "Gravación de videos largos sin interrupciones."
   ]
 },
@@ -12,6 +36,18 @@
   "fecha": "18/07/2026",
   "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.5/Skrynix_Instalador_V1.0.5.dmg",
   "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
     "Correción de errores en la exportación del video."
   ]
 },
@@ -20,6 +56,18 @@
     "fecha": "2026-07-05",
     "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.4/Skrynix_Instalador_V1.0.4.dmg",
     "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
       "Codificación a 60 FPS estables con procesamiento en tiempo real nativo (VideoToolbox).",
       "Escalado dinámico e inteligente para pantallas 4K y Retina para reducir un 50% la carga de la GPU.",
       "Compresión HEVC optimizada con bitrate variable para ahorrar espacio en disco sin perder nitidez.",
@@ -32,6 +80,18 @@
     "fecha": "2026-07-05",
     "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.3/Skrynix_Instalador_V1.0.3.dmg",
     "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
       "Optimización del sistema de etiquetas (Tags) para un correcto ordenamiento en el historial.",
       "Correcciones menores en la interfaz gráfica y mejoras de estabilidad general."
     ]
@@ -41,6 +101,18 @@
     "fecha": "2026-07-05",
     "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.2/Skrynix_Instalador_V1.0.2.dmg",
     "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
       "Grabación de voz (micrófono) integrada y sincronizada.",
       "Nueva interfaz flotante tipo pastilla (NSPanel) con soporte para pantalla completa.",
       "Temporizador e indicador de tiempo de grabación en tiempo real.",
@@ -52,6 +124,18 @@
     "fecha": "2026-07-04",
     "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.1/Skrynix_Instalador_V1.0.1.dmg",
     "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
       "Corrección de errores menores en la exportación de archivos de vídeo.",
       "Optimización en el consumo de CPU durante la captura de pantalla.",
       "Estabilización del renderizado de la interfaz gráfica principal."
@@ -62,6 +146,18 @@
     "fecha": "2026-07-02",
     "url_descarga": "https://github.com/weblocalstudio/Skrynix/releases/download/v1.0.0/Skrynix_Instalador_V1.0.0.dmg",
     "novedades": [
+  {
+    "version": "1.0.7",
+    "fecha": "16/12/2026",
+    "url_descarga": "https://github.com/webrealiza/Skrynix/releases/download/v1.0.7/Skrynix_Instalador_V1.0.7.dmg",
+    "novedades": [
+      "Grabaciones largas estables: sin cortes, rayas ni audio desajustado tras una pausa.",
+      "Elige la resolución: nativa, 4K, 1440p, 1080p o 720p.",
+      "Si macOS interrumpe la captura, se reconecta sola.",
+      "Cerrar la ventana ya no detiene la grabación.",
+      "Instalador notarizado por Apple."
+    ]
+  },
       "Lanzamiento inicial de Skrynix.",
       "Captura de vídeo de pantalla nativa mediante ScreenCaptureKit.",
       "Grabación del audio interno del sistema.",

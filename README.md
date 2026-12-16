@@ -5,7 +5,7 @@ Skrynix es una aplicación de grabación de pantalla nativa, ultraligera y de al
 A diferencia de otras herramientas pesadas, Skrynix se ejecuta en segundo plano con un impacto mínimo en el procesador, ofreciendo una experiencia fluida incluso durante sesiones de juego intensas o tareas de desarrollo exigentes.
 
 🌍 **Sitio Web Oficial:** [skrynix.weblocalstudio.es](https://skrynix.weblocalstudio.es)  
-📦 **Descargar Instalador:** [Últimas Versiones / Releases](https://github.com/weblocalstudio/Skrynix/releases)
+📦 **Descargar Instalador:** [Últimas Versiones / Releases](https://github.com/webrealiza/Skrynix/releases)
 
 ---
 
@@ -16,6 +16,10 @@ A diferencia de otras herramientas pesadas, Skrynix se ejecuta en segundo plano 
 * **⏱️ Cronómetro Flotante Global:** Una mini-interfaz flotante te acompaña en la esquina superior de la pantalla. No se oculta al cambiar de aplicación y te mantiene al tanto del tiempo exacto de grabación.
 * **⌨️ Atajo de Teclado Global (`⌥ + R`):** Inicia y detiene tus grabaciones al instante desde cualquier lugar del sistema, sin necesidad de abrir paneles molestos o interrumpir lo que estás haciendo.
 * **🔒 Sandbox & Privacidad Segura:** Tus grabaciones se procesan de forma local y segura. Gracias a la integración con el sistema de permisos de Apple, tú decides en qué carpeta se guardan tus archivos `.mov`.
+
+* **📐 Resolución a elegir:** nativa, 4K, 1440p, 1080p o 720p.
+
+El código de la app está en la carpeta [`app/`](app).
 
 ---
 
@@ -33,8 +37,8 @@ A diferencia de otras herramientas pesadas, Skrynix se ejecuta en segundo plano 
 
 Para instalar Skrynix en tu Mac de forma definitiva, sigue estos sencillos pasos:
 
-1. Ve a la sección de **[Releases](https://.github.com/weblocalstudio/Skrynix/releases)** en la parte derecha de este repositorio.
-2. Descarga la versión más reciente del archivo ejecutable empaquetado: `Instalador_Skrynix.dmg`.
+1. Ve a la sección de **[Releases](https://github.com/webrealiza/Skrynix/releases)** en la parte derecha de este repositorio.
+2. Descarga la versión más reciente del archivo ejecutable empaquetado: `Skrynix_Instalador_V1.0.7.dmg`.
 3. Haz doble clic sobre el archivo descargado para montar el disco virtual en tu Mac.
 4. Arrastra el icono de **Skrynix** directamente dentro de tu carpeta de **Aplicaciones**.
 5. Abre la aplicación desde tu Launchpad o Finder por primera vez.
