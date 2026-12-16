@@ -29,7 +29,7 @@ El código de la app está en la carpeta [`app/`](app).
 * **Arquitectura:** Optimizado para Apple Silicon (M1, M2, M3, M4) y compatible con procesadores Intel.
 * **Permisos requeridos:** * Grabación de pantalla y audio del sistema.
   * Acceso al micrófono (para capturar tu voz).
-  * Accesibilidad (para el funcionamiento del atajo de teclado global).
+  * Monitorización de entrada (para el funcionamiento del atajo de teclado global).
 
 ---
 
@@ -38,7 +38,7 @@ El código de la app está en la carpeta [`app/`](app).
 Para instalar Skrynix en tu Mac de forma definitiva, sigue estos sencillos pasos:
 
 1. Ve a la sección de **[Releases](https://github.com/webrealiza/Skrynix/releases)** en la parte derecha de este repositorio.
-2. Descarga la versión más reciente del archivo ejecutable empaquetado: `Skrynix_Instalador_V1.0.7.dmg`.
+2. Descarga la versión más reciente del archivo ejecutable empaquetado: `Skrynix_Instalador_V1.0.8.dmg`.
 3. Haz doble clic sobre el archivo descargado para montar el disco virtual en tu Mac.
 4. Arrastra el icono de **Skrynix** directamente dentro de tu carpeta de **Aplicaciones**.
 5. Abre la aplicación desde tu Launchpad o Finder por primera vez.
